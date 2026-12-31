@@ -24,6 +24,66 @@ const PROJECTS = [
     tags: ["18U Rack", "Proxmox VE", "H13SSW", "Live Migration"],
   },
   {
+    id: "fortigate-200g-3d",
+    title: "Fortinet FortiGate 200G — 3D CAD Teardown",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/fortigate_200g.webp?v=1",
+    url: "https://roshak15.github.io/fortigate-200g-3d/",
+    repo: "https://github.com/roshak15/fortigate-200g-3d",
+    desc: "Interaktivní rozebíratelný 3D model NGFW firewallu FG-200G / FG-201G (21 dílů dle datasheetu, QSG a SP5/NP7Lite + CP10 Fast Path dokumentace) s přepínačem volitelného 480 GB SSD, Cycles rendery a 360° videem.",
+    tags: ["FG-200G / 201G", "SP5 / NP7Lite", "Exploded View", "360° MP4"],
+  },
+  {
+    id: "paloalto-pa-3410-3d",
+    title: "Palo Alto Networks PA-3410 — 3D Hardware & Simulátor",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/paloalto_pa3410.webp?v=1",
+    url: "https://roshak15.github.io/paloalto-pa-3410-3d/",
+    repo: "https://github.com/roshak15/paloalto-pa-3410-3d",
+    desc: "1RU NGFW firewall (12 uzlů): SP3 12jádrový SoC, 26portový Switch ASIC, 480 GB SSD, 2× 450 W PSU s failoverem, režimy HA Active / ZTP / Fan Fault, vektorové SVG schéma Management vs. Data Plane a WebAudio ventilátory.",
+    tags: ["PA-3410", "SP3 SoC", "PSU & Fan Failover", "SVG Schéma"],
+  },
+  {
+    id: "mikrotik-ccr2216-3d",
+    title: "MikroTik CCR2216-1G-12XS-2XQ — 3D 100G Teardown",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/mikrotik_ccr2216.webp?v=1",
+    url: "https://roshak15.github.io/mikrotik-ccr2216-3d/",
+    repo: "https://github.com/roshak15/mikrotik-ccr2216-3d",
+    desc: "100G Cloud Core Router (15 komponent): CPU AL73400, přepínací ASIC Marvell 98DX8525, 2× QSFP28 + 12× SFP28, simulace 1+1 Hot-Swap PSU (12POW150), 4× ventilátorů, L3HW offloading vs. CPU routing a interaktivní SVG blokové schéma.",
+    tags: ["100G QSFP28", "L3HW 98DX8525", "Hot-Swap PSU", "Diagnostika"],
+  },
+  {
+    id: "mikrotik-crs518-3d",
+    title: "MikroTik CRS518-16XS-2XQ-RM — 3D Switch Lab",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/mikrotik_crs518.webp?v=1",
+    url: "https://roshak15.github.io/mikrotik-crs518-3d/",
+    repo: "https://github.com/roshak15/mikrotik-crs518-3d",
+    desc: "1U podnikový switch (1,2 Tbps Aldrin2 98DX8525, 2× 100G QSFP28, 16× 25G SFP28) s 3D animací vysunutí PSU/FAN hot-swap modulů, prouděním vzduchu, testem L3HW (600 Gbps vs. 0,45 Gbps CPU) a ukázkami RouterOS v7 CLI.",
+    tags: ["25G/100G Switch", "Hot-Swap PSU/FAN", "L3HW / MLAG", "RouterOS v7"],
+  },
+  {
+    id: "unifi-u7pro-flex25g-3d",
+    title: "UniFi U7 Pro & USW-Flex-2.5G-8-PoE — 3D Topologie",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/unifi_u7pro_flex25g.webp?v=1",
+    url: "https://roshak15.github.io/unifi-u7pro-flex25g-3d/",
+    repo: "https://github.com/roshak15/unifi-u7pro-flex25g-3d",
+    desc: "Rozebíratelné 3D modely Wi-Fi 7 AP (U7 Pro) a 2.5G PoE switche (USW-Flex-2.5G-8-PoE) plus propojená SDN topologie s animovanými PoE/datovými pulzy, výpočtem PoE rozpočtu (16–196 W) a 360° videem.",
+    tags: ["Wi-Fi 7", "2.5G PoE", "SDN Topologie", "Exploded View"],
+  },
+  {
     id: "tplink-tl-wr841n-3d",
     title: "TP-Link TL-WR841N (v14) — 3D CAD Teardown",
     category: "hardware",
@@ -53,7 +113,7 @@ const PROJECTS = [
     category: "networking",
     categoryLabel: "Sítě & Protokoly",
     accent: "#a855f7",
-    thumb: "assets/thumbs/mikrotik_packet_flow.webp?v=1",
+    thumb: "assets/thumbs/mikrotik_packet_flow.webp?v=2",
     url: "https://roshak15.github.io/mikrotik-packet-flow-3d/",
     repo: "https://github.com/roshak15/mikrotik-packet-flow-3d",
     desc: "Synchronizace rozebíratelného 3D MikroTiku s klikatelným SVG diagramem RouterOS v7 Packet Flow: 5 scénářů (SRC-NAT, DST-NAT, Input, Output, Bridge HW Offload ON vs. OFF mezi Switch PPE a ARM CPU).",
@@ -65,23 +125,11 @@ const PROJECTS = [
     category: "networking",
     categoryLabel: "Sítě & Protokoly",
     accent: "#a855f7",
-    thumb: "assets/thumbs/home_packet_tracer.webp?v=1",
+    thumb: "assets/thumbs/home_packet_tracer.webp?v=2",
     url: "https://roshak15.github.io/mikrotik-home-packet-tracer-3d/",
     repo: "https://github.com/roshak15/mikrotik-home-packet-tracer-3d",
     desc: "Průřez dvoupatrovým domem (Router, Switch, AP2, NAS, Smart TV, PC, Internet) propojený se živým 4vrstvým TCP/IP zásobníkem a Mini-Wireshark inspektorem hlaviček se zvýrazněním změn (MAC, TTL, NAT).",
     tags: ["TCP/IP", "Mini-Wireshark", "ARP / NAT / Wi-Fi", "4. ročník SŠ"],
-  },
-  {
-    id: "krypto-vizualizace-3d",
-    title: "Kryptografie v praxi (4Ky) — 3D Animace & Knihovna",
-    category: "security",
-    categoryLabel: "Kyberbezpečnost",
-    accent: "#f59e0b",
-    thumb: "assets/thumbs/krypto_vizualizace.webp?v=1",
-    url: "https://roshak15.github.io/krypto-vizualizace-3d/",
-    repo: "https://github.com/roshak15/krypto-vizualizace-3d",
-    desc: "6 FullHD 30fps animovaných výukových modulů (ECC křivky, SHA-256 & PKI, Hybridní TLS 1.3, SSL Decryption na NGFW, Digitální podpis, TCP 3-Way Handshake), 12 PNG snímků, zdrojový .blend a 3D GLB knihovna.",
-    tags: ["6× FullHD MP4", "ECC / TLS 1.3 / NGFW", "TCP Handshake", ".blend + GLB"],
   },
 ];
 
@@ -143,8 +191,8 @@ chipBtns.forEach((btn) => {
   });
 });
 
-searchInput.addEventListener("input", () => {
-  query = searchInput.value;
+searchInput.addEventListener("input", (e) => {
+  query = e.target.value;
   render();
 });
 
