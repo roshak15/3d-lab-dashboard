@@ -1,15 +1,15 @@
 const PROJECTS = [
   {
     id: "vmware-networking-3d",
-    title: "VMware Workstation Pro — 3D Virtuální sítě",
+    title: "Multi-Hypervisor & Kontejnery — 3D Síťová laboratoř",
     category: "virtualization",
     categoryLabel: "Virtualizace",
     accent: "#22c55e",
-    thumb: "assets/thumbs/vmware_networking.webp?v=1",
+    thumb: "assets/thumbs/vmware_networking.webp?v=2",
     url: "https://roshak15.github.io/vmware-networking-3d/",
     repo: "https://github.com/roshak15/vmware-networking-3d",
-    desc: "Otevíratelné 3D Host PC, 5 živých vSwitchů (VMnet0/8/1/2, LAN-Lab-A), dynamické přidávání VM1–VM6 nad PC, všech 6 síťových režimů dle dokumentace, Virtual Network Editor a živá 3D animace paketů (SRC-NAT, Port Forwarding, DROP).",
-    tags: ["Bridged / NAT / Host-Only", "LAN Segment", "VM1–VM6", "Multi-NIC Router"],
+    desc: "4vrstvý 3D simulátor s přepínačem VMware Workstation Pro, Microsoft Hyper-V a Linux KVM / libvirt (Routed, Macvtap, WinNAT, AllowManagementOS). Nad Linux VM lze přes boční konfigurátor přidávat kontejnery Docker, Podman i LXC s validací kolizí portů a 2-úrovňovým DNAT.",
+    tags: ["VMware / Hyper-V / KVM", "Docker / Podman / LXC", "Konfigurátor portů", "2-Level DNAT"],
   },
   {
     id: "supermicro-proxmox-rack-3d",
