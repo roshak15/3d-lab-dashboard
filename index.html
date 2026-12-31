@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>3D IT &amp; Síťová Laboratoř — Dashboard podprojektů</title>
+  <meta name="description" content="Rozcestník interaktivních 3D výukových aplikací (Blender 4.5 LTS + Three.js): MikroTik hAP ax², TP-Link TL-WR841N, RouterOS Packet Flow, Domácí Packet Tracer, Kryptografie v praxi, Supermicro Proxmox Rack a VMware Workstation Pro." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Crect x='10' y='10' width='19' height='19' rx='5' fill='%2338bdf8'/%3E%3Crect x='35' y='10' width='19' height='19' rx='5' fill='%2322c55e'/%3E%3Crect x='10' y='35' width='19' height='19' rx='5' fill='%23a855f7'/%3E%3Crect x='35' y='35' width='19' height='19' rx='5' fill='%23f59e0b'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <div class="page-wrap">
+    <header class="hero glass">
+      <div class="hero-left">
+        <div class="badge-row">
+          <span class="pill pill-accent">Blender 4.5 LTS • Cycles OptiX</span>
+          <span class="pill pill-green">Three.js • WebGL • Mobilní UI</span>
+        </div>
+        <h1>3D IT &amp; Síťová Laboratoř</h1>
+        <p class="hero-sub">
+          Interaktivní rozcestník všech 3D výukových podprojektů — od rozebíratelných CAD modelů routerů a 18U serverového racku přes simulaci RouterOS, TCP/IP a VMware sítí až po 3D výuku kryptografie.
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="stat-num" id="stat-total">7</span>
+          <span class="stat-lbl">Živých 3D projektů</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">4</span>
+          <span class="stat-lbl">Tematické okruhy</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">100 %</span>
+          <span class="stat-lbl">GitHub Pages</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="toolbar glass" aria-label="Filtrování a vyhledávání projektů">
+      <div class="filter-chips" id="filter-chips" role="tablist">
+        <button class="chip active" type="button" data-cat="all" role="tab" aria-selected="true">Vše (7)</button>
+        <button class="chip" type="button" data-cat="hardware" role="tab" aria-selected="false">Hardware 3D</button>
+        <button class="chip" type="button" data-cat="networking" role="tab" aria-selected="false">Sítě &amp; Protokoly</button>
+        <button class="chip" type="button" data-cat="virtualization" role="tab" aria-selected="false">Virtualizace</button>
+        <button class="chip" type="button" data-cat="security" role="tab" aria-selected="false">Kyberbezpečnost</button>
+      </div>
+      <div class="search-wrap">
+        <input id="search-input" type="search" placeholder="Hledat projekt, protokol, čip (např. NAT, VMware, ECC)…" aria-label="Hledat v podprojektech" />
+      </div>
+    </section>
+
+    <main id="projects-grid" class="projects-grid" aria-live="polite"></main>
+
+    <footer class="footer">
+      <span>Publikováno na <strong>roshak15.github.io</strong> • Vytvořeno pro interaktivní výuku IT, sítí a kybernetické bezpečnosti</span>
+      <a href="https://github.com/roshak15?tab=repositories" target="_blank" rel="noopener noreferrer">Všechny repozitáře na GitHubu ↗</a>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js?v=1"></script>
+</body>
+</html>

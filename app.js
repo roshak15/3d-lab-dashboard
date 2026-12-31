@@ -1,0 +1,151 @@
+const PROJECTS = [
+  {
+    id: "vmware-networking-3d",
+    title: "VMware Workstation Pro — 3D Virtuální sítě",
+    category: "virtualization",
+    categoryLabel: "Virtualizace",
+    accent: "#22c55e",
+    thumb: "assets/thumbs/vmware_networking.webp?v=1",
+    url: "https://roshak15.github.io/vmware-networking-3d/",
+    repo: "https://github.com/roshak15/vmware-networking-3d",
+    desc: "Otevíratelné 3D Host PC, 5 živých vSwitchů (VMnet0/8/1/2, LAN-Lab-A), dynamické přidávání VM1–VM6 nad PC, všech 6 síťových režimů dle dokumentace, Virtual Network Editor a živá 3D animace paketů (SRC-NAT, Port Forwarding, DROP).",
+    tags: ["Bridged / NAT / Host-Only", "LAN Segment", "VM1–VM6", "Multi-NIC Router"],
+  },
+  {
+    id: "supermicro-proxmox-rack-3d",
+    title: "Supermicro AS-1115CS-TNR & Proxmox VE 18U Rack",
+    category: "virtualization",
+    categoryLabel: "Virtualizace",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/supermicro_proxmox.webp?v=1",
+    url: "https://roshak15.github.io/supermicro-proxmox-rack-3d/",
+    repo: "https://github.com/roshak15/supermicro-proxmox-rack-3d",
+    desc: "Kompletní 18U 19\" serverový rack se 3 uzly, vysouvací a rozebíratelný 1U server Supermicro H13SSW (19 dílů), živá simulace Proxmox VE clusteru (Live Migration, PSU failover), 3D airflow, SVG blokové schéma a kvíz.",
+    tags: ["18U Rack", "Proxmox VE", "H13SSW", "Live Migration"],
+  },
+  {
+    id: "tplink-tl-wr841n-3d",
+    title: "TP-Link TL-WR841N (v14) — 3D CAD Teardown",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/tplink_wr841n.webp?v=1",
+    url: "https://roshak15.github.io/tplink-tl-wr841n-3d/",
+    repo: "https://github.com/roshak15/tplink-tl-wr841n-3d",
+    desc: "Rozebíratelný 3D CAD model klasického N300 routeru podle oficiální dokumentace v14: perleťový kryt s drážkami a logem, přední LED světlovody, 2× 5 dBi antény, MediaTek MT7628NN, modrý WAN + 4× oranžový LAN a 360° video.",
+    tags: ["Exploded View", "MT7628NN", "UV Textury", "360° MP4"],
+  },
+  {
+    id: "mikrotik-hap-ax2-3d",
+    title: "MikroTik hAP ax² — 3D CAD Teardown",
+    category: "hardware",
+    categoryLabel: "Hardware 3D",
+    accent: "#38bdf8",
+    thumb: "assets/thumbs/mikrotik_hap_ax2.webp?v=1",
+    url: "https://roshak15.github.io/mikrotik-hap-ax2-3d/",
+    repo: "https://github.com/roshak15/mikrotik-hap-ax2-3d",
+    desc: "Detailní rozebíratelný 3D model svislého Tower Case routeru C52iG-5HaxD2HaxD-TC (9 dílů): průhledný polykarbonátový stojánek, pasivní hliníkový chladič, IPQ-6010, QCA8075, 4× Wi-Fi 6 PIFA antény a Cycles rendery.",
+    tags: ["Exploded View", "IPQ-6010", "Wi-Fi 6", "360° MP4"],
+  },
+  {
+    id: "mikrotik-packet-flow-3d",
+    title: "MikroTik RouterOS v7 — 3D Packet Flow",
+    category: "networking",
+    categoryLabel: "Sítě & Protokoly",
+    accent: "#a855f7",
+    thumb: "assets/thumbs/mikrotik_packet_flow.webp?v=1",
+    url: "https://roshak15.github.io/mikrotik-packet-flow-3d/",
+    repo: "https://github.com/roshak15/mikrotik-packet-flow-3d",
+    desc: "Synchronizace rozebíratelného 3D MikroTiku s klikatelným SVG diagramem RouterOS v7 Packet Flow: 5 scénářů (SRC-NAT, DST-NAT, Input, Output, Bridge HW Offload ON vs. OFF mezi Switch PPE a ARM CPU).",
+    tags: ["RouterOS v7", "HW Offload", "SRC/DST-NAT", "SVG + 3D"],
+  },
+  {
+    id: "mikrotik-home-packet-tracer-3d",
+    title: "3D Simulátor domácí sítě (Packet Tracer & Wireshark)",
+    category: "networking",
+    categoryLabel: "Sítě & Protokoly",
+    accent: "#a855f7",
+    thumb: "assets/thumbs/home_packet_tracer.webp?v=1",
+    url: "https://roshak15.github.io/mikrotik-home-packet-tracer-3d/",
+    repo: "https://github.com/roshak15/mikrotik-home-packet-tracer-3d",
+    desc: "Průřez dvoupatrovým domem (Router, Switch, AP2, NAS, Smart TV, PC, Internet) propojený se živým 4vrstvým TCP/IP zásobníkem a Mini-Wireshark inspektorem hlaviček se zvýrazněním změn (MAC, TTL, NAT).",
+    tags: ["TCP/IP", "Mini-Wireshark", "ARP / NAT / Wi-Fi", "4. ročník SŠ"],
+  },
+  {
+    id: "krypto-vizualizace-3d",
+    title: "Kryptografie v praxi (4Ky) — 3D Animace & Knihovna",
+    category: "security",
+    categoryLabel: "Kyberbezpečnost",
+    accent: "#f59e0b",
+    thumb: "assets/thumbs/krypto_vizualizace.webp?v=1",
+    url: "https://roshak15.github.io/krypto-vizualizace-3d/",
+    repo: "https://github.com/roshak15/krypto-vizualizace-3d",
+    desc: "6 FullHD 30fps animovaných výukových modulů (ECC křivky, SHA-256 & PKI, Hybridní TLS 1.3, SSL Decryption na NGFW, Digitální podpis, TCP 3-Way Handshake), 12 PNG snímků, zdrojový .blend a 3D GLB knihovna.",
+    tags: ["6× FullHD MP4", "ECC / TLS 1.3 / NGFW", "TCP Handshake", ".blend + GLB"],
+  },
+];
+
+const gridEl = document.getElementById("projects-grid");
+const searchInput = document.getElementById("search-input");
+const chipBtns = Array.from(document.querySelectorAll("#filter-chips .chip"));
+
+let activeCat = "all";
+let query = "";
+
+function render() {
+  const q = query.trim().toLowerCase();
+  const filtered = PROJECTS.filter((p) => {
+    if (activeCat !== "all" && p.category !== activeCat) return false;
+    if (!q) return true;
+    const hay = `${p.title} ${p.desc} ${p.categoryLabel} ${p.tags.join(" ")}`.toLowerCase();
+    return hay.includes(q);
+  });
+
+  if (filtered.length === 0) {
+    gridEl.innerHTML = `<div class="empty-state glass">Žádný podprojekt neodpovídá filtru „${query}“. Zkus vymazat hledání nebo přepnout kategorii na <strong>Vše</strong>.</div>`;
+    return;
+  }
+
+  gridEl.innerHTML = filtered
+    .map(
+      (p) => `
+      <article class="card glass" style="--card-accent:${p.accent}">
+        <a class="thumb-wrap" href="${p.url}" target="_blank" rel="noopener noreferrer" aria-label="Otevřít ${p.title}">
+          <img src="${p.thumb}" alt="Náhled projektu ${p.title}" loading="lazy" />
+          <span class="cat-badge">${p.categoryLabel}</span>
+          <span class="status-badge"><span class="status-dot"></span>Live</span>
+        </a>
+        <div class="card-body">
+          <h2 class="card-title">${p.title}</h2>
+          <p class="card-desc">${p.desc}</p>
+          <div class="tags">
+            ${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
+          </div>
+          <div class="card-actions">
+            <a class="btn-open" href="${p.url}" target="_blank" rel="noopener noreferrer">Otevřít 3D aplikaci ↗</a>
+            <a class="btn-repo" href="${p.repo}" target="_blank" rel="noopener noreferrer" title="Zdrojový kód na GitHubu">GitHub</a>
+          </div>
+        </div>
+      </article>`
+    )
+    .join("");
+}
+
+chipBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    activeCat = btn.dataset.cat;
+    chipBtns.forEach((b) => {
+      const on = b === btn;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", String(on));
+    });
+    render();
+  });
+});
+
+searchInput.addEventListener("input", () => {
+  query = searchInput.value;
+  render();
+});
+
+render();
